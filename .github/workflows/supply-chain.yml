@@ -21,7 +21,7 @@ jobs:
 
       - name: Instalar herramientas
         run: |
-          ./scripts/0-instalar.sh
+          bash scripts/0-instalar.sh
           echo "$HOME/.local/bin" >> "$GITHUB_PATH"
 
       - name: SCA del código
