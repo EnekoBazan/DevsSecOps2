@@ -1,0 +1,4 @@
+# Claves privadas: nunca al repositorio
+*.key
+*.tar.gz
+__pycache__/
