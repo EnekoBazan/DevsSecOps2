@@ -1,0 +1,29 @@
+--- evidencias/antes/imagen.tsv	2027-01-01 20:18:02.545894100 +0100
++++ evidencias/despues/imagen.tsv	2027-01-01 21:17:52.614048200 +0100
+@@ -120,7 +120,7 @@
+ importlib-metadata	4.12.0
+ iniconfig	1.1.1
+ init-system-helpers	1.66ubuntu1
+-jinja2	3.1.4
++jinja2	3.1.6
+ keyboxd	2.4.4-2ubuntu17.7
+ lark	1.1.9
+ launch	3.4.13
+@@ -344,7 +344,7 @@
+ libzstd1	1.5.5+dfsg2-2ubuntu0.1
+ lifecycle-msgs	2.0.4
+ linux-libc-dev	6.8.0-163.163
+-login	1:4.13+dfsg1-4ubuntu3.2
++login	1:4.13+dfsg1-4ubuntu3.4
+ logsave	1.47.0-2.4~exp1ubuntu4.1
+ lsb-release	12.0-2
+ lto-disabled-list	47
+@@ -367,7 +367,7 @@
+ openssl	3.0.13-0ubuntu3.18
+ osrf-pycommon	2.1.7
+ packaging	24.0
+-passwd	1:4.13+dfsg1-4ubuntu3.2
++passwd	1:4.13+dfsg1-4ubuntu3.4
+ patch	2.7.6-7ubuntu0.24.04.2
+ perl	5.38.2-3.2ubuntu0.9
+ perl-base	5.38.2-3.2ubuntu0.9
