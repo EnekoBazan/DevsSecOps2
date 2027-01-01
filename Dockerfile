@@ -8,6 +8,9 @@ RUN pip install --no-cache-dir --target /deps -r requirements.txt
 
 # Etapa 2: imagen final, sin pip
 FROM ${BASE_IMAGE}
+RUN apt-get update \
+    && apt-get install -y --only-upgrade login passwd \
+    && rm -rf /var/lib/apt/lists/*
 WORKDIR /app
 COPY --from=deps /deps /app/deps
 COPY robot_node.py .
