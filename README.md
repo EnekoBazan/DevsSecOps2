@@ -23,9 +23,9 @@ git commit -am "Actualizar Jinja2 a 3.1.6"  # así el resumen apunta al commit c
 | Entregable | Ubicación |
 |---|---|
 | 1. Dependencias y vulnerabilidades | `evidencias/*/resumen.md`, `trivy-*.json`, `grype-imagen.json` |
-| 2. Plan de remediación | Por redactar, a partir de `evidencias/*/altas-y-criticas.csv` |
+| 2. Plan de remediación | `PLAN_REMEDIACION.md` |
 | 3. SBOM y comparación | `evidencias/*/sbom-*.json`, `*.diff` |
 | 4. Firma y verificación | `evidencias/firma/` |
 | 5. Procedencia y verificación | `evidencias/procedencia/` |
 | 6. Workflow y política | `.github/workflows/supply-chain.yml`, `POLITICA.md` |
-| 7. Recomendación final | Por redactar |
+| 7. Recomendación final | `RECOMENDACION.md` |
