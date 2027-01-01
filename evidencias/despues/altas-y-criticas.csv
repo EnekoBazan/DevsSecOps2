@@ -400,5 +400,3 @@
 "linux-libc-dev","6.8.0-163.163","sin parche","CVE-2026-99586","HIGH","kernel: kernel: arm-smmu-v3: unauthorized memory access via incomplete TLB range invalidation"
 "linux-libc-dev","6.8.0-163.163","sin parche","CVE-2026-99792","HIGH","kernel: kernel: ksmbd: Denial of Service via use-after-free during tree disconnect"
 "linux-libc-dev","6.8.0-163.163","sin parche","CVE-2026-99860","HIGH","kernel: kernel: IPsec authentication bypass via fragmented packet reassembly"
-"login","1:4.13+dfsg1-4ubuntu3.2","1:4.13+dfsg1-4ubuntu3.4","CVE-2026-150246","HIGH","shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
-"passwd","1:4.13+dfsg1-4ubuntu3.2","1:4.13+dfsg1-4ubuntu3.4","CVE-2026-150246","HIGH","shadow-utils: shadow-utils: LPE via AccountsService and shadow-utils - Prefix symlink race to root"
