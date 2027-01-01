@@ -1,0 +1,10 @@
+## Artefacto original
+SHA-256: 7dd831ffb5867f4dde5b787a5a890091d6053a1639411deef80786a1cf277dd9
+Verificación correcta. Código de salida: 0
+Commit del build:    7db1e39d4125775c1483c332d22b2a9d29f88f04
+Commit de este repo: desconocido
+
+## Copia modificada
+
+Error: HTTP 404: Not Found (https://api.github.com/repos/EnekoBazan/DevsSecOps2/attestations/sha256:35421b14796b81a0cb6f866da9a3acd40f22c53a69a4ad414f7ed2d82355f343?per_page=30&predicate_type=https%3A%2F%2Fslsa.dev%2Fprovenance%2Fv1)
+Código de salida: 1
